@@ -15,6 +15,7 @@
 - ESP32
 - Raspberry Pi
 - Power BI
+- Tableau
 - Web Development (Basics)
 
 ## Certifications
